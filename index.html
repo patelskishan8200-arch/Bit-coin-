@@ -17,7 +17,7 @@
       --blue: #38bdf8;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-    body { background: var(--bg); color: var(--text); padding: 18px; max-width: 1040px; margin: 0 auto; }
+    body { background: var(--bg); color: var(--text); padding: 18px; max-width: 1080px; margin: 0 auto; }
     header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; padding-bottom: 12px; border-bottom: 1px solid var(--border); }
     h1 { font-size: 1.3rem; letter-spacing: 0.3px; }
     .meta { font-size: 0.82rem; color: var(--muted); display: flex; align-items: center; gap: 8px; }
@@ -33,7 +33,7 @@
     .badge.put { background: rgba(255, 77, 109, 0.15); color: var(--red); border: 1px solid var(--red); }
     .badge.wait { background: rgba(245, 183, 0, 0.12); color: var(--amber); border: 1px solid var(--amber); }
 
-    .tf-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(225px, 1fr)); gap: 12px; margin-bottom: 16px; }
+    .tf-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(235px, 1fr)); gap: 12px; margin-bottom: 16px; }
     .tf-card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 15px; display: flex; flex-direction: column; gap: 8px; }
     .tf-head { display: flex; justify-content: space-between; align-items: center; }
     .tf-title { font-size: 0.95rem; font-weight: 700; }
@@ -42,16 +42,17 @@
     .tf-badge.call { background: rgba(0, 210, 138, 0.15); color: var(--green); }
     .tf-badge.put { background: rgba(255, 77, 109, 0.15); color: var(--red); }
     .tf-badge.wait { background: rgba(245, 183, 0, 0.12); color: var(--amber); }
-    .tf-metrics { font-size: 0.8rem; color: var(--muted); line-height: 1.5; }
+    .tf-metrics { font-size: 0.79rem; color: var(--muted); line-height: 1.5; }
     .tf-metrics b { color: var(--text); font-weight: 600; }
+    .tf-levels { border-top: 1px solid var(--border); padding-top: 8px; margin-top: 2px; font-size: 0.8rem; line-height: 1.55; }
+    .sl { color: var(--red); font-weight: 600; }
+    .tp { color: var(--green); font-weight: 600; }
 
     .section-title { font-size: 0.82rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.8px; margin: 14px 0 8px; }
     .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin-bottom: 16px; }
     .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 15px; }
     .card .label { font-size: 0.75rem; color: var(--muted); text-transform: uppercase; margin-bottom: 5px; }
     .card .val { font-size: 1.2rem; font-weight: 600; }
-    .sl { color: var(--red); }
-    .tp { color: var(--green); }
 
     .reason { background: var(--card); border-left: 3px solid var(--blue); border-radius: 6px; padding: 12px 15px; margin-bottom: 16px; font-size: 0.9rem; line-height: 1.45; }
     .news-list { list-style: none; }
@@ -82,31 +83,35 @@
 
   <div class="reason" id="reason">Fetching live candlestick data from Binance Vision...</div>
 
-  <div class="section-title">Multi-Timeframe Signal Matrix</div>
+  <div class="section-title">Multi-Timeframe Signal Matrix (With SL &amp; Targets)</div>
   <div class="tf-grid">
-    <div class="tf-card" id="card-15m">
+    <div class="tf-card">
       <div class="tf-head"><span class="tf-title">15m</span><span class="tf-role">Scalping</span></div>
       <div class="tf-badge wait" id="sig-15m">LOADING</div>
       <div class="tf-metrics" id="met-15m">EMA 9/21 + VWAP + RSI</div>
+      <div class="tf-levels" id="lvl-15m">—</div>
     </div>
-    <div class="tf-card" id="card-30m">
+    <div class="tf-card">
       <div class="tf-head"><span class="tf-title">30m</span><span class="tf-role">Intraday Confirm</span></div>
       <div class="tf-badge wait" id="sig-30m">LOADING</div>
       <div class="tf-metrics" id="met-30m">EMA 21/55 + RSI + ADX</div>
+      <div class="tf-levels" id="lvl-30m">—</div>
     </div>
-    <div class="tf-card" id="card-1h">
+    <div class="tf-card">
       <div class="tf-head"><span class="tf-title">1H</span><span class="tf-role">Primary Options</span></div>
       <div class="tf-badge wait" id="sig-1h">LOADING</div>
       <div class="tf-metrics" id="met-1h">EMA 21/55/200 + MACD</div>
+      <div class="tf-levels" id="lvl-1h">—</div>
     </div>
-    <div class="tf-card" id="card-4h">
+    <div class="tf-card">
       <div class="tf-head"><span class="tf-title">4H</span><span class="tf-role">Macro Bias</span></div>
       <div class="tf-badge wait" id="sig-4h">LOADING</div>
       <div class="tf-metrics" id="met-4h">EMA 50/200 + ADX</div>
+      <div class="tf-levels" id="lvl-4h">—</div>
     </div>
   </div>
 
-  <div class="section-title">Delta Exchange 1H Options Execution Plan</div>
+  <div class="section-title" id="exec-title">Delta Exchange Active Execution Plan</div>
   <div class="grid">
     <div class="card">
       <div class="label">Recommended Contract</div>
@@ -226,6 +231,24 @@
       return vol ? pv / vol : slice[slice.length - 1].close;
     }
 
+    function calcLevels(price, atr, dir) {
+      if (dir === "CALL") {
+        return { sl: price - 1.5 * atr, t1: price + 2 * atr, t2: price + 3 * atr };
+      } else if (dir === "PUT") {
+        return { sl: price + 1.5 * atr, t1: price - 2 * atr, t2: price - 3 * atr };
+      }
+      return null;
+    }
+
+    function renderLevels(elId, lvl) {
+      const el = document.getElementById(elId);
+      if (!lvl) {
+        el.innerHTML = `<span style="color:var(--muted)">No active setup</span>`;
+        return;
+      }
+      el.innerHTML = `SL: <span class="sl">${fmt(lvl.sl)}</span><br>T1: <span class="tp">${fmt(lvl.t1)}</span> • T2: <span class="tp">${fmt(lvl.t2)}</span>`;
+    }
+
     function setBadge(el, text, cls) {
       el.textContent = text;
       el.className = "tf-badge " + cls;
@@ -241,46 +264,52 @@
         ]);
 
         const price = c15[c15.length - 1].close;
+        const strikeStep = price >= 30000 ? 500 : 200;
+        const atm = Math.round(price / strikeStep) * strikeStep;
+
         document.getElementById("price").textContent = fmt(price);
         document.getElementById("updated").textContent = `Live • ${new Date().toLocaleTimeString()}`;
 
         let bullCount = 0, bearCount = 0;
 
-        // --- 15m Scalping (EMA 9/21 + VWAP + RSI) ---
+        // --- 15m Scalping ---
         const cl15 = c15.map(c => c.close);
         const e9_15 = ema(cl15, 9).at(-1), e21_15 = ema(cl15, 21).at(-1);
-        const r15 = rsi(cl15), vw15 = vwapRecent(c15, 24);
+        const r15 = rsi(cl15), vw15 = vwapRecent(c15, 24), { atr: atr15 } = atrAdx(c15);
+        let dir15 = null;
         if (e9_15 > e21_15 && price > vw15 && r15 >= 50 && r15 <= 72) {
-          setBadge(document.getElementById("sig-15m"), "SCALP CALL", "call"); bullCount++;
+          setBadge(document.getElementById("sig-15m"), "SCALP CALL", "call"); bullCount++; dir15 = "CALL";
         } else if (e9_15 < e21_15 && price < vw15 && r15 <= 50 && r15 >= 28) {
-          setBadge(document.getElementById("sig-15m"), "SCALP PUT", "put"); bearCount++;
+          setBadge(document.getElementById("sig-15m"), "SCALP PUT", "put"); bearCount++; dir15 = "PUT";
         } else {
           setBadge(document.getElementById("sig-15m"), "WAIT / CHOP", "wait");
         }
+        const lvl15 = calcLevels(price, atr15, dir15);
         document.getElementById("met-15m").innerHTML = `EMA9/21: <b>${Math.round(e9_15)}/${Math.round(e21_15)}</b><br>VWAP: <b>${fmt(vw15)}</b> • RSI: <b>${r15.toFixed(1)}</b>`;
+        renderLevels("lvl-15m", lvl15);
 
-        // --- 30m Intraday (EMA 21/55 + RSI + ADX) ---
+        // --- 30m Intraday ---
         const cl30 = c30.map(c => c.close);
         const e21_30 = ema(cl30, 21).at(-1), e55_30 = ema(cl30, 55).at(-1);
-        const r30 = rsi(cl30), { adx: adx30 } = atrAdx(c30);
+        const r30 = rsi(cl30), { atr: atr30, adx: adx30 } = atrAdx(c30);
+        let dir30 = null;
         if (adx30 >= 18 && e21_30 > e55_30 && r30 >= 50) {
-          setBadge(document.getElementById("sig-30m"), "CALL BIAS", "call"); bullCount++;
+          setBadge(document.getElementById("sig-30m"), "CALL BIAS", "call"); bullCount++; dir30 = "CALL";
         } else if (adx30 >= 18 && e21_30 < e55_30 && r30 <= 50) {
-          setBadge(document.getElementById("sig-30m"), "PUT BIAS", "put"); bearCount++;
+          setBadge(document.getElementById("sig-30m"), "PUT BIAS", "put"); bearCount++; dir30 = "PUT";
         } else {
           setBadge(document.getElementById("sig-30m"), "WAIT / CHOP", "wait");
         }
+        const lvl30 = calcLevels(price, atr30, dir30);
         document.getElementById("met-30m").innerHTML = `EMA21/55: <b>${Math.round(e21_30)}/${Math.round(e55_30)}</b><br>RSI: <b>${r30.toFixed(1)}</b> • ADX: <b>${adx30.toFixed(1)}</b>`;
+        renderLevels("lvl-30m", lvl30);
 
-        // --- 1H Primary Options (EMA 21/55/200 + MACD + RSI + ADX + ATR) ---
+        // --- 1H Primary Options ---
         const cl1h = c1h.map(c => c.close);
         const e21_1 = ema(cl1h, 21).at(-1), e55_1 = ema(cl1h, 55).at(-1), e200_1 = ema(cl1h, 200).at(-1);
         const r1h = rsi(cl1h), mh1 = macdHist(cl1h), { atr: atr1h, adx: adx1h } = atrAdx(c1h);
         const last1h = c1h[c1h.length - 1], range1h = last1h.high - last1h.low;
-        const strikeStep = price >= 30000 ? 500 : 200;
-        const atm = Math.round(price / strikeStep) * strikeStep;
-
-        let reason = "", contract = "Stay in Cash (Avoid Theta Decay)", sl = null, t1 = null, t2 = null;
+        let dir1h = null, reason = "";
         if (range1h > 2 * atr1h) {
           setBadge(document.getElementById("sig-1h"), "OVEREXTENDED", "wait");
           reason = `1H candle range ($${Math.round(range1h)}) > 2× ATR ($${Math.round(2 * atr1h)}). Wait for pullback to 21 EMA.`;
@@ -288,38 +317,56 @@
           setBadge(document.getElementById("sig-1h"), "WAIT / CHOP", "wait");
           reason = `1H ADX is ${adx1h.toFixed(1)} (< 20). Sideways chop eats option premiums on Delta Exchange.`;
         } else if (price > e200_1 && e21_1 > e55_1 && r1h >= 50 && r1h <= 68 && mh1.now >= mh1.prev) {
-          setBadge(document.getElementById("sig-1h"), "STRONG CALL", "call"); bullCount++;
-          contract = `C-BTC-${atm} (ATM Daily/Weekly)`;
-          sl = price - 1.5 * atr1h; t1 = price + 2 * atr1h; t2 = price + 3 * atr1h;
+          setBadge(document.getElementById("sig-1h"), "STRONG CALL", "call"); bullCount++; dir1h = "CALL";
           reason = "1H aligned bullish: above 200 EMA, 21 > 55 EMA, rising MACD histogram, healthy RSI.";
         } else if (price < e200_1 && e21_1 < e55_1 && r1h >= 32 && r1h <= 50 && mh1.now <= mh1.prev) {
-          setBadge(document.getElementById("sig-1h"), "STRONG PUT", "put"); bearCount++;
-          contract = `P-BTC-${atm} (ATM Daily/Weekly)`;
-          sl = price + 1.5 * atr1h; t1 = price - 2 * atr1h; t2 = price - 3 * atr1h;
+          setBadge(document.getElementById("sig-1h"), "STRONG PUT", "put"); bearCount++; dir1h = "PUT";
           reason = "1H aligned bearish: below 200 EMA, 21 < 55 EMA, falling MACD histogram, healthy RSI.";
         } else {
           setBadge(document.getElementById("sig-1h"), "NEUTRAL / WAIT", "wait");
-          reason = "1H indicators not fully aligned yet. Watch for pullback to 21 EMA with ADX > 20.";
+          reason = "1H indicators not fully aligned yet. Showing lower-timeframe execution levels below if active.";
         }
+        const lvl1h = calcLevels(price, atr1h, dir1h);
         document.getElementById("met-1h").innerHTML = `200EMA: <b>${Math.round(e200_1)}</b> • ADX: <b>${adx1h.toFixed(1)}</b><br>RSI: <b>${r1h.toFixed(1)}</b> • ATR: <b>$${Math.round(atr1h)}</b>`;
-        document.getElementById("reason").textContent = reason;
-        document.getElementById("contract").textContent = contract;
-        document.getElementById("sl").textContent = fmt(sl);
-        document.getElementById("t1").textContent = fmt(t1);
-        document.getElementById("t2").textContent = fmt(t2);
+        renderLevels("lvl-1h", lvl1h);
 
-        // --- 4H Macro Bias (EMA 50/200 + ADX) ---
+        // --- 4H Macro Bias ---
         const cl4h = c4h.map(c => c.close);
         const e50_4 = ema(cl4h, 50).at(-1), e200_4 = ema(cl4h, 200).at(-1);
-        const { adx: adx4h } = atrAdx(c4h);
+        const { atr: atr4h, adx: adx4h } = atrAdx(c4h);
+        let dir4h = null;
         if (price > e200_4 && e50_4 > e200_4) {
-          setBadge(document.getElementById("sig-4h"), "BULLISH TREND", "call"); bullCount++;
+          setBadge(document.getElementById("sig-4h"), "BULLISH TREND", "call"); bullCount++; dir4h = "CALL";
         } else if (price < e200_4 && e50_4 < e200_4) {
-          setBadge(document.getElementById("sig-4h"), "BEARISH TREND", "put"); bearCount++;
+          setBadge(document.getElementById("sig-4h"), "BEARISH TREND", "put"); bearCount++; dir4h = "PUT";
         } else {
           setBadge(document.getElementById("sig-4h"), "RANGE / MIXED", "wait");
         }
+        const lvl4h = calcLevels(price, atr4h, dir4h);
         document.getElementById("met-4h").innerHTML = `EMA50/200: <b>${Math.round(e50_4)}/${Math.round(e200_4)}</b><br>ADX: <b>${adx4h.toFixed(1)}</b>`;
+        renderLevels("lvl-4h", lvl4h);
+
+        // --- Bottom Execution Plan: Auto-select best active signal (1H -> 30m -> 15m) ---
+        let activeTF = null, activeDir = null, activeLvl = null;
+        if (dir1h) { activeTF = "1H OPTIONS"; activeDir = dir1h; activeLvl = lvl1h; }
+        else if (dir30) { activeTF = "30m INTRADAY"; activeDir = dir30; activeLvl = lvl30; }
+        else if (dir15) { activeTF = "15m SCALP (PERP / QUICK)"; activeDir = dir15; activeLvl = lvl15; }
+
+        document.getElementById("reason").textContent = reason;
+        if (activeLvl) {
+          document.getElementById("exec-title").textContent = `Delta Exchange Active Execution Plan — ${activeTF} (${activeDir})`;
+          const prefix = activeDir === "CALL" ? "C" : "P";
+          document.getElementById("contract").textContent = `${prefix}-BTC-${atm} (ATM Daily/Weekly)`;
+          document.getElementById("sl").textContent = fmt(activeLvl.sl);
+          document.getElementById("t1").textContent = fmt(activeLvl.t1);
+          document.getElementById("t2").textContent = fmt(activeLvl.t2);
+        } else {
+          document.getElementById("exec-title").textContent = "Delta Exchange Active Execution Plan";
+          document.getElementById("contract").textContent = "Stay in Cash (Avoid Theta Decay)";
+          document.getElementById("sl").textContent = "—";
+          document.getElementById("t1").textContent = "—";
+          document.getElementById("t2").textContent = "—";
+        }
 
         // --- Confluence Score Badge ---
         const cBadge = document.getElementById("confluence-badge");
@@ -364,7 +411,7 @@
 
     updateLive();
     loadNews();
-    setInterval(updateLive, 15000); // Live refresh every 15 seconds
+    setInterval(updateLive, 15000);
   </script>
 </body>
 </html>
