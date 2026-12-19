@@ -23,6 +23,9 @@ jobs:
       - name: Run BTC signal script
         run: python btc_signal.py
 
+      - name: Run Backtest
+        run: python backtest_btc.py
+
       - name: Commit and push updated signals.json
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
