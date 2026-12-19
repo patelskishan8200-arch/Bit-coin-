@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BTC 1H Delta Signal Terminal</title>
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --card: #131823;
+      --border: #232b3a;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --green: #00d28a;
+      --red: #ff4d6d;
+      --amber: #f5b700;
+      --blue: #38bdf8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body { background: var(--bg); color: var(--text); padding: 20px; max-width: 980px; margin: 0 auto; }
+    header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 20px; padding-bottom: 14px; border-bottom: 1px solid var(--border); }
+    h1 { font-size: 1.35rem; letter-spacing: 0.4px; }
+    .meta { font-size: 0.85rem; color: var(--muted); }
+    .hero { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 22px; margin-bottom: 18px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+    .price-box .label { font-size: 0.8rem; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; }
+    .price-box .price { font-size: 2.2rem; font-weight: 700; margin-top: 4px; }
+    .badge { padding: 10px 18px; border-radius: 8px; font-weight: 700; font-size: 1.05rem; letter-spacing: 0.5px; }
+    .badge.call { background: rgba(0, 210, 138, 0.15); color: var(--green); border: 1px solid var(--green); }
+    .badge.put { background: rgba(255, 77, 109, 0.15); color: var(--red); border: 1px solid var(--red); }
+    .badge.wait { background: rgba(245, 183, 0, 0.12); color: var(--amber); border: 1px solid var(--amber); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-bottom: 18px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 16px; }
+    .card .label { font-size: 0.78rem; color: var(--muted); text-transform: uppercase; margin-bottom: 6px; }
+    .card .val { font-size: 1.25rem; font-weight: 600; }
+    .reason { background: var(--card); border-left: 3px solid var(--blue); border-radius: 6px; padding: 14px 16px; margin-bottom: 18px; font-size: 0.95rem; line-height: 1.5; }
+    .news-list { list-style: none; }
+    .news-list li { padding: 10px 0; border-bottom: 1px solid var(--border); }
+    .news-list li:last-child { border-bottom: none; }
+    .news-list a { color: var(--text); text-decoration: none; font-size: 0.92rem; line-height: 1.4; }
+    .news-list a:hover { color: var(--blue); }
+    .news-date { font-size: 0.75rem; color: var(--muted); margin-top: 3px; }
+    .sl { color: var(--red); }
+    .tp { color: var(--green); }
+    footer { text-align: center; font-size: 0.78rem; color: var(--muted); margin-top: 24px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>₿ BTC 1H Delta Signal Terminal</h1>
+    <div class="meta" id="updated">Loading latest signal...</div>
+  </header>
+
+  <div class="hero">
+    <div class="price-box">
+      <div class="label">BTCUSDT (1H Close)</div>
+      <div class="price" id="price">--</div>
+    </div>
+    <div id="signal-badge" class="badge wait">LOADING...</div>
+  </div>
+
+  <div class="reason" id="reason">Fetching latest 1-hour confluence analysis...</div>
+
+  <div class="grid">
+    <div class="card">
+      <div class="label">Delta Exchange Setup</div>
+      <div class="val" id="contract" style="font-size:1.05rem;">--</div>
+    </div>
+    <div class="card">
+      <div class="label">BTC Stop-Loss (1.5× ATR)</div>
+      <div class="val sl" id="sl">--</div>
+    </div>
+    <div class="card">
+      <div class="label">Target 1 (Book 50% / 2× ATR)</div>
+      <div class="val tp" id="t1">--</div>
+    </div>
+    <div class="card">
+      <div class="label">Target 2 (Exit / 3× ATR)</div>
+      <div class="val tp" id="t2">--</div>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="card"><div class="label">21 / 55 / 200 EMA</div><div class="val" id="emas" style="font-size:1rem;">--</div></div>
+    <div class="card"><div class="label">RSI (14)</div><div class="val" id="rsi">--</div></div>
+    <div class="card"><div class="label">ADX (14) — Chop &lt; 20</div><div class="val" id="adx">--</div></div>
+    <div class="card"><div class="label">ATR (14) — Volatility</div><div class="val" id="atr">--</div></div>
+  </div>
+
+  <div class="card">
+    <div class="label" style="margin-bottom:10px;">Latest Bitcoin News</div>
+    <ul class="news-list" id="news"></ul>
+  </div>
+
+  <footer>
+    Decision-support tool only. Options & leverage carry risk. Always verify spreads and expiry on Delta Exchange before entering.
+  </footer>
+
+  <script>
+    const fmt = (n) => (n !== null && n !== undefined) ? `$${Number(n).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}` : "—";
+
+    async function loadData() {
+      try {
+        const res = await fetch(`signals.json?t=${Date.now()}`);
+        const d = await res.json();
+
+        document.getElementById("updated").textContent = `Updated: ${d.updated_utc}`;
+        document.getElementById("price").textContent = fmt(d.price);
+
+        const badge = document.getElementById("signal-badge");
+        badge.textContent = `${d.signal} • ${d.action}`;
+        badge.className = "badge " + (d.action.includes("CALL") ? "call" : d.action.includes("PUT") ? "put" : "wait");
+
+        document.getElementById("reason").textContent = d.reason;
+        document.getElementById("contract").textContent = d.delta_contract;
+        document.getElementById("sl").textContent = fmt(d.levels.stop_loss);
+        document.getElementById("t1").textContent = fmt(d.levels.target_1);
+        document.getElementById("t2").textContent = fmt(d.levels.target_2);
+
+        const i = d.indicators;
+        document.getElementById("emas").textContent = `${Math.round(i.ema_21)} / ${Math.round(i.ema_55)} / ${Math.round(i.ema_200)}`;
+        document.getElementById("rsi").textContent = i.rsi_14;
+        document.getElementById("adx").textContent = i.adx_14;
+        document.getElementById("atr").textContent = fmt(i.atr_14);
+
+        const newsEl = document.getElementById("news");
+        if (d.news && d.news.length) {
+          newsEl.innerHTML = d.news.map(item => `
+            <li>
+              <a href="${item.link}" target="_blank" rel="noopener">${item.title}</a>
+              <div class="news-date">${item.date}</div>
+            </li>
+          `).join("");
+        } else {
+          newsEl.innerHTML = `<li class="meta">No recent news loaded.</li>`;
+        }
+      } catch (err) {
+        document.getElementById("reason").textContent = "Run the GitHub Action once to generate signals.json.";
+      }
+    }
+    loadData();
+  </script>
+</body>
+</html>
