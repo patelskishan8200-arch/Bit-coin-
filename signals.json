@@ -1,27 +1,32 @@
 {
-  "updated_utc": "2026-12-20 18:36 UTC",
+  "updated_utc": "2026-12-20 19:31 UTC",
   "symbol": "BTCUSDT (1H)",
-  "price": 46771.23,
+  "price": 46856.88,
   "signal": "WAIT / CHOP",
   "action": "NO TRADE",
   "reason": "ADX is 18.8 (< 20). Sideways market eats option premiums on Delta Exchange.",
   "delta_contract": "Stay in Cash (Avoid Theta Decay)",
   "levels": {
-    "entry": 46771.23,
+    "entry": 46856.88,
     "stop_loss": null,
     "target_1": null,
     "target_2": null
   },
   "indicators": {
-    "ema_21": 46650.81,
-    "ema_55": 46437.58,
-    "ema_200": 46238.76,
-    "rsi_14": 52.68,
+    "ema_21": 46677.81,
+    "ema_55": 46456.01,
+    "ema_200": 46256.74,
+    "rsi_14": 54.13,
     "adx_14": 18.82,
-    "atr_14": 364.54,
-    "macd_hist": 8.61
+    "atr_14": 360.46,
+    "macd_hist": 25.6
   },
   "news": [
+    {
+      "title": "Hodler\u2019s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+      "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "date": "Sun, 20 Dec 2026 19:00:00 +0000"
+    },
     {
       "title": "Here\u2019s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
@@ -46,11 +51,6 @@
       "title": "Bitcoin developers unveil \u2018Waystone\u2019 to protect BTC from quantum theft",
       "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
       "date": "Fri, 18 Dec 2026 09:54:19 +0000"
-    },
-    {
-      "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
-      "link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "date": "Fri, 18 Dec 2026 00:18:02 +0000"
     }
   ]
 }
