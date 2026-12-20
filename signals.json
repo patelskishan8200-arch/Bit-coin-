@@ -1,27 +1,32 @@
 {
-  "updated_utc": "2026-12-20 07:40 UTC",
+  "updated_utc": "2026-12-20 08:31 UTC",
   "symbol": "BTCUSDT (1H)",
-  "price": 46481.94,
+  "price": 46635.79,
   "signal": "BULLISH BIAS (WAIT)",
   "action": "WATCH FOR CALL",
   "reason": "Trend is bullish, but wait for RSI (50-68) & MACD histogram alignment on pullback to 21 EMA.",
   "delta_contract": "Stay in Cash (Avoid Theta Decay)",
   "levels": {
-    "entry": 46481.94,
+    "entry": 46635.79,
     "stop_loss": null,
     "target_1": null,
     "target_2": null
   },
   "indicators": {
-    "ema_21": 46737.48,
-    "ema_55": 46362.06,
-    "ema_200": 46422.08,
-    "rsi_14": 43.38,
-    "adx_14": 24.35,
-    "atr_14": 304.48,
-    "macd_hist": -118.36
+    "ema_21": 46734.36,
+    "ema_55": 46374.4,
+    "ema_200": 46430.36,
+    "rsi_14": 48.05,
+    "adx_14": 23.86,
+    "atr_14": 301.47,
+    "macd_hist": -95.52
   },
   "news": [
+    {
+      "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+      "link": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "date": "Sun, 20 Dec 2026 07:43:00 +0000"
+    },
     {
       "title": "Here\u2019s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
@@ -46,11 +51,6 @@
       "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
       "link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
       "date": "Fri, 18 Dec 2026 00:18:02 +0000"
-    },
-    {
-      "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-      "link": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "date": "Thu, 17 Dec 2026 17:35:38 +0000"
     }
   ]
 }
