@@ -1,25 +1,25 @@
 {
-  "updated_utc": "2026-12-20 17:42 UTC",
+  "updated_utc": "2026-12-20 18:36 UTC",
   "symbol": "BTCUSDT (1H)",
-  "price": 46834.95,
+  "price": 46771.23,
   "signal": "WAIT / CHOP",
   "action": "NO TRADE",
-  "reason": "ADX is 19.4 (< 20). Sideways market eats option premiums on Delta Exchange.",
+  "reason": "ADX is 18.8 (< 20). Sideways market eats option premiums on Delta Exchange.",
   "delta_contract": "Stay in Cash (Avoid Theta Decay)",
   "levels": {
-    "entry": 46834.95,
+    "entry": 46771.23,
     "stop_loss": null,
     "target_1": null,
     "target_2": null
   },
   "indicators": {
-    "ema_21": 46649.35,
-    "ema_55": 46429.36,
-    "ema_200": 46221.23,
-    "rsi_14": 53.78,
-    "adx_14": 19.39,
-    "atr_14": 379.58,
-    "macd_hist": 3.07
+    "ema_21": 46650.81,
+    "ema_55": 46437.58,
+    "ema_200": 46238.76,
+    "rsi_14": 52.68,
+    "adx_14": 18.82,
+    "atr_14": 364.54,
+    "macd_hist": 8.61
   },
   "news": [
     {
