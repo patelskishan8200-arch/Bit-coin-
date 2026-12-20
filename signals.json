@@ -1,25 +1,25 @@
 {
-  "updated_utc": "2026-12-20 13:42 UTC",
+  "updated_utc": "2026-12-20 14:38 UTC",
   "symbol": "BTCUSDT (1H)",
-  "price": 47258.01,
+  "price": 46305.69,
   "signal": "WAIT - OVEREXTENDED",
   "action": "NO TRADE",
-  "reason": "Latest 1H candle range ($942) exceeds 2x ATR ($661). Wait for a pullback to the 21 EMA.",
+  "reason": "Latest 1H candle range ($1,183) exceeds 2x ATR ($783). Wait for a pullback to the 21 EMA.",
   "delta_contract": "Stay in Cash (Avoid Theta Decay)",
   "levels": {
-    "entry": 47258.01,
+    "entry": 46305.69,
     "stop_loss": null,
     "target_1": null,
     "target_2": null
   },
   "indicators": {
-    "ema_21": 46704.14,
-    "ema_55": 46417.11,
-    "ema_200": 46311.29,
-    "rsi_14": 64.64,
-    "adx_14": 23.45,
-    "atr_14": 330.63,
-    "macd_hist": -4.26
+    "ema_21": 46653.45,
+    "ema_55": 46407.09,
+    "ema_200": 46296.9,
+    "rsi_14": 42.99,
+    "adx_14": 22.06,
+    "atr_14": 391.52,
+    "macd_hist": -34.44
   },
   "news": [
     {
