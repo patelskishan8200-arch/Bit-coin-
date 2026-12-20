@@ -1,36 +1,36 @@
 {
-  "updated_utc": "2026-12-20 11:19 UTC",
+  "updated_utc": "2026-12-20 12:29 UTC",
   "symbol": "BTCUSDT (1H)",
-  "price": 46442.14,
+  "price": 46567.9,
   "signal": "BULLISH BIAS (WAIT)",
   "action": "WATCH FOR CALL",
   "reason": "Trend is bullish, but wait for RSI (50-68) & MACD histogram alignment on pullback to 21 EMA.",
   "delta_contract": "Stay in Cash (Avoid Theta Decay)",
   "levels": {
-    "entry": 46442.14,
+    "entry": 46567.9,
     "stop_loss": null,
     "target_1": null,
     "target_2": null
   },
   "indicators": {
-    "ema_21": 46656.71,
-    "ema_55": 46379.07,
-    "ema_200": 46308.57,
-    "rsi_14": 42.98,
-    "adx_14": 24.29,
-    "atr_14": 282.89,
-    "macd_hist": -79.61
+    "ema_21": 46653.89,
+    "ema_55": 46387.99,
+    "ema_200": 46308.97,
+    "rsi_14": 47.47,
+    "adx_14": 23.62,
+    "atr_14": 283.59,
+    "macd_hist": -59.39
   },
   "news": [
+    {
+      "title": "Here\u2019s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "date": "Sun, 20 Dec 2026 12:15:00 +0000"
+    },
     {
       "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
       "link": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
       "date": "Sun, 20 Dec 2026 07:43:00 +0000"
-    },
-    {
-      "title": "Here\u2019s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "date": "Fri, 18 Dec 2026 21:58:56 +0000"
     },
     {
       "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
