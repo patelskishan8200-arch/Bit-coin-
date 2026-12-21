@@ -1,27 +1,32 @@
 {
-  "updated_utc": "2026-12-21 17:29 UTC",
+  "updated_utc": "2026-12-21 18:30 UTC",
   "symbol": "BTCUSDT (1H)",
-  "price": 45025.61,
-  "signal": "BEARISH BIAS (WAIT)",
-  "action": "WATCH FOR PUT",
-  "reason": "Trend is bearish, but wait for RSI (32-50) & MACD histogram alignment on bounce to 21 EMA.",
-  "delta_contract": "Stay in Cash (Avoid Theta Decay)",
+  "price": 44811.28,
+  "signal": "STRONG PUT",
+  "action": "BUY PUT (PE)",
+  "reason": "Price below 200 EMA, bearish 21/55 EMA stack, falling MACD, and healthy bearish RSI.",
+  "delta_contract": "P-BTC-45000 (ATM Daily/Weekly)",
   "levels": {
-    "entry": 45025.61,
-    "stop_loss": null,
-    "target_1": null,
-    "target_2": null
+    "entry": 44811.28,
+    "stop_loss": 45395.5,
+    "target_1": 44032.3,
+    "target_2": 43642.8
   },
   "indicators": {
-    "ema_21": 45547.16,
-    "ema_55": 45943.32,
-    "ema_200": 46021.45,
-    "rsi_14": 35.59,
-    "adx_14": 34.81,
-    "atr_14": 400.38,
-    "macd_hist": -15.87
+    "ema_21": 45467.37,
+    "ema_55": 45897.55,
+    "ema_200": 46036.58,
+    "rsi_14": 32.64,
+    "adx_14": 35.88,
+    "atr_14": 389.49,
+    "macd_hist": -29.5
   },
   "news": [
+    {
+      "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
+      "link": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "date": "Mon, 21 Dec 2026 17:42:56 +0000"
+    },
     {
       "title": "Here\u2019s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
@@ -46,11 +51,6 @@
       "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
       "link": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
       "date": "Sun, 20 Dec 2026 07:43:00 +0000"
-    },
-    {
-      "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-      "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "date": "Fri, 18 Dec 2026 21:09:22 +0000"
     }
   ]
 }
