@@ -1,27 +1,32 @@
 {
-  "updated_utc": "2026-12-21 12:41 UTC",
+  "updated_utc": "2026-12-21 13:50 UTC",
   "symbol": "BTCUSDT (1H)",
-  "price": 45112.03,
+  "price": 45106.89,
   "signal": "BEARISH BIAS (WAIT)",
   "action": "WATCH FOR PUT",
   "reason": "Trend is bearish, but wait for RSI (32-50) & MACD histogram alignment on bounce to 21 EMA.",
   "delta_contract": "Stay in Cash (Avoid Theta Decay)",
   "levels": {
-    "entry": 45112.03,
+    "entry": 45106.89,
     "stop_loss": null,
     "target_1": null,
     "target_2": null
   },
   "indicators": {
-    "ema_21": 45802.67,
-    "ema_55": 46105.77,
-    "ema_200": 46078.43,
-    "rsi_14": 34.01,
-    "adx_14": 29.23,
-    "atr_14": 382.62,
-    "macd_hist": -78.64
+    "ema_21": 45735.3,
+    "ema_55": 46068.39,
+    "ema_200": 46072.07,
+    "rsi_14": 34.54,
+    "adx_14": 30.5,
+    "atr_14": 373.45,
+    "macd_hist": -71.26
   },
   "news": [
+    {
+      "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
+      "link": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "date": "Mon, 21 Dec 2026 13:28:07 +0000"
+    },
     {
       "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
       "link": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
@@ -46,11 +51,6 @@
       "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
       "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
       "date": "Fri, 18 Dec 2026 21:09:22 +0000"
-    },
-    {
-      "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
-      "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "date": "Fri, 18 Dec 2026 17:40:44 +0000"
     }
   ]
 }
