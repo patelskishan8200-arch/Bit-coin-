@@ -1,36 +1,31 @@
 {
-  "updated_utc": "2026-12-21 04:50 UTC",
+  "updated_utc": "2026-12-21 05:49 UTC",
   "symbol": "BTCUSDT (1H)",
-  "price": 45707.71,
+  "price": 45755.49,
   "signal": "BEARISH BIAS (WAIT)",
   "action": "WATCH FOR PUT",
   "reason": "Trend is bearish, but wait for RSI (32-50) & MACD histogram alignment on bounce to 21 EMA.",
   "delta_contract": "Stay in Cash (Avoid Theta Decay)",
   "levels": {
-    "entry": 45707.71,
+    "entry": 45755.49,
     "stop_loss": null,
     "target_1": null,
     "target_2": null
   },
   "indicators": {
-    "ema_21": 46273.89,
-    "ema_55": 46334.7,
-    "ema_200": 46204.47,
-    "rsi_14": 39.16,
-    "adx_14": 23.34,
-    "atr_14": 421.14,
-    "macd_hist": -100.66
+    "ema_21": 46224.77,
+    "ema_55": 46313.16,
+    "ema_200": 46186.76,
+    "rsi_14": 40.18,
+    "adx_14": 24.38,
+    "atr_14": 407.29,
+    "macd_hist": -88.93
   },
   "news": [
     {
       "title": "Hodler\u2019s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
       "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
       "date": "Sun, 20 Dec 2026 19:00:00 +0000"
-    },
-    {
-      "title": "Here\u2019s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "date": "Sun, 20 Dec 2026 12:15:00 +0000"
     },
     {
       "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
@@ -51,6 +46,11 @@
       "title": "Bitcoin developers unveil \u2018Waystone\u2019 to protect BTC from quantum theft",
       "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
       "date": "Fri, 18 Dec 2026 09:54:19 +0000"
+    },
+    {
+      "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+      "link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "date": "Fri, 18 Dec 2026 00:18:02 +0000"
     }
   ]
 }
