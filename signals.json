@@ -1,25 +1,25 @@
 {
-  "updated_utc": "2026-12-21 03:43 UTC",
+  "updated_utc": "2026-12-21 04:50 UTC",
   "symbol": "BTCUSDT (1H)",
-  "price": 45590.01,
-  "signal": "STRONG PUT",
-  "action": "BUY PUT (PE)",
-  "reason": "Price below 200 EMA, bearish 21/55 EMA stack, falling MACD, and healthy bearish RSI.",
-  "delta_contract": "P-BTC-45500 (ATM Daily/Weekly)",
+  "price": 45707.71,
+  "signal": "BEARISH BIAS (WAIT)",
+  "action": "WATCH FOR PUT",
+  "reason": "Trend is bearish, but wait for RSI (32-50) & MACD histogram alignment on bounce to 21 EMA.",
+  "delta_contract": "Stay in Cash (Avoid Theta Decay)",
   "levels": {
-    "entry": 45590.01,
-    "stop_loss": 46226.9,
-    "target_1": 44740.8,
-    "target_2": 44316.2
+    "entry": 45707.71,
+    "stop_loss": null,
+    "target_1": null,
+    "target_2": null
   },
   "indicators": {
-    "ema_21": 46331.36,
-    "ema_55": 46358.25,
-    "ema_200": 46204.19,
-    "rsi_14": 36.69,
-    "adx_14": 22.03,
-    "atr_14": 424.59,
-    "macd_hist": -104.92
+    "ema_21": 46273.89,
+    "ema_55": 46334.7,
+    "ema_200": 46204.47,
+    "rsi_14": 39.16,
+    "adx_14": 23.34,
+    "atr_14": 421.14,
+    "macd_hist": -100.66
   },
   "news": [
     {
