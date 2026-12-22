@@ -1,27 +1,32 @@
 {
-  "updated_utc": "2026-12-22 09:39 UTC",
+  "updated_utc": "2026-12-22 10:37 UTC",
   "symbol": "BTCUSDT (1H)",
-  "price": 45369.16,
+  "price": 45671.6,
   "signal": "BEARISH BIAS (WAIT)",
   "action": "WATCH FOR PUT",
   "reason": "Trend is bearish, but wait for RSI (32-50) & MACD histogram alignment on bounce to 21 EMA.",
   "delta_contract": "Stay in Cash (Avoid Theta Decay)",
   "levels": {
-    "entry": 45369.16,
+    "entry": 45671.6,
     "stop_loss": null,
     "target_1": null,
     "target_2": null
   },
   "indicators": {
-    "ema_21": 45262.6,
-    "ema_55": 45591.64,
-    "ema_200": 45941.77,
-    "rsi_14": 50.75,
-    "adx_14": 25.32,
-    "atr_14": 422.45,
-    "macd_hist": 68.27
+    "ema_21": 45300.45,
+    "ema_55": 45594.81,
+    "ema_200": 45962.94,
+    "rsi_14": 55.36,
+    "adx_14": 23.82,
+    "atr_14": 427.91,
+    "macd_hist": 88.94
   },
   "news": [
+    {
+      "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
+      "link": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "date": "Tue, 22 Dec 2026 10:14:15 +0000"
+    },
     {
       "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
       "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
@@ -46,11 +51,6 @@
       "title": "Hodler\u2019s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
       "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
       "date": "Sun, 20 Dec 2026 19:00:00 +0000"
-    },
-    {
-      "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
-      "link": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "date": "Sun, 20 Dec 2026 07:43:00 +0000"
     }
   ]
 }
