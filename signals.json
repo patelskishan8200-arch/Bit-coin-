@@ -1,36 +1,31 @@
 {
-  "updated_utc": "2026-12-22 05:38 UTC",
+  "updated_utc": "2026-12-22 06:42 UTC",
   "symbol": "BTCUSDT (1H)",
-  "price": 44908.87,
-  "signal": "WAIT - OVEREXTENDED",
-  "action": "NO TRADE",
-  "reason": "Latest 1H candle range ($867) exceeds 2x ATR ($819). Wait for a pullback to the 21 EMA.",
-  "delta_contract": "Stay in Cash (Avoid Theta Decay)",
+  "price": 44682.62,
+  "signal": "STRONG PUT",
+  "action": "BUY PUT (PE)",
+  "reason": "Price below 200 EMA, bearish 21/55 EMA stack, falling MACD, and healthy bearish RSI.",
+  "delta_contract": "P-BTC-44500 (ATM Daily/Weekly)",
   "levels": {
-    "entry": 44908.87,
-    "stop_loss": null,
-    "target_1": null,
-    "target_2": null
+    "entry": 44682.62,
+    "stop_loss": 45300.3,
+    "target_1": 43859.0,
+    "target_2": 43447.2
   },
   "indicators": {
-    "ema_21": 45298.71,
-    "ema_55": 45658.15,
-    "ema_200": 45918.06,
-    "rsi_14": 41.76,
-    "adx_14": 29.55,
-    "atr_14": 409.51,
-    "macd_hist": 88.26
+    "ema_21": 45234.48,
+    "ema_55": 45619.91,
+    "ema_200": 45922.07,
+    "rsi_14": 38.76,
+    "adx_14": 29.4,
+    "atr_14": 411.8,
+    "macd_hist": 38.82
   },
   "news": [
     {
       "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
       "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
       "date": "Tue, 22 Dec 2026 00:25:54 +0000"
-    },
-    {
-      "title": "Here\u2019s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "date": "Mon, 21 Dec 2026 22:20:25 +0000"
     },
     {
       "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
@@ -51,6 +46,11 @@
       "title": "Hodler\u2019s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
       "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
       "date": "Sun, 20 Dec 2026 19:00:00 +0000"
+    },
+    {
+      "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+      "link": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "date": "Sun, 20 Dec 2026 07:43:00 +0000"
     }
   ]
 }
