@@ -1,27 +1,32 @@
 {
-  "updated_utc": "2026-12-22 16:37 UTC",
+  "updated_utc": "2026-12-22 17:31 UTC",
   "symbol": "BTCUSDT (1H)",
-  "price": 45501.05,
+  "price": 45045.79,
   "signal": "WAIT / CHOP",
   "action": "NO TRADE",
-  "reason": "ADX is 17.3 (< 20). Sideways market eats option premiums on Delta Exchange.",
+  "reason": "ADX is 16.4 (< 20). Sideways market eats option premiums on Delta Exchange.",
   "delta_contract": "Stay in Cash (Avoid Theta Decay)",
   "levels": {
-    "entry": 45501.05,
+    "entry": 45045.79,
     "stop_loss": null,
     "target_1": null,
     "target_2": null
   },
   "indicators": {
-    "ema_21": 45335.37,
-    "ema_55": 45550.1,
-    "ema_200": 45929.19,
-    "rsi_14": 52.75,
-    "adx_14": 17.35,
-    "atr_14": 404.86,
-    "macd_hist": 58.79
+    "ema_21": 45298.27,
+    "ema_55": 45527.61,
+    "ema_200": 45925.65,
+    "rsi_14": 44.96,
+    "adx_14": 16.4,
+    "atr_14": 404.99,
+    "macd_hist": 22.01
   },
   "news": [
+    {
+      "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
+      "link": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "date": "Tue, 22 Dec 2026 17:15:35 +0000"
+    },
     {
       "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
       "link": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
@@ -46,11 +51,6 @@
       "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
       "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
       "date": "Tue, 22 Dec 2026 00:25:54 +0000"
-    },
-    {
-      "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
-      "link": "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "date": "Mon, 21 Dec 2026 17:42:56 +0000"
     }
   ]
 }
