@@ -1,27 +1,32 @@
 {
-  "updated_utc": "2026-12-22 12:37 UTC",
+  "updated_utc": "2026-12-22 13:49 UTC",
   "symbol": "BTCUSDT (1H)",
-  "price": 45452.77,
-  "signal": "BEARISH BIAS (WAIT)",
-  "action": "WATCH FOR PUT",
-  "reason": "Trend is bearish, but wait for RSI (32-50) & MACD histogram alignment on bounce to 21 EMA.",
+  "price": 45165.09,
+  "signal": "WAIT / CHOP",
+  "action": "NO TRADE",
+  "reason": "ADX is 19.4 (< 20). Sideways market eats option premiums on Delta Exchange.",
   "delta_contract": "Stay in Cash (Avoid Theta Decay)",
   "levels": {
-    "entry": 45452.77,
+    "entry": 45165.09,
     "stop_loss": null,
     "target_1": null,
     "target_2": null
   },
   "indicators": {
-    "ema_21": 45307.93,
-    "ema_55": 45576.83,
-    "ema_200": 45950.11,
-    "rsi_14": 51.73,
-    "adx_14": 20.86,
-    "atr_14": 418.16,
-    "macd_hist": 70.43
+    "ema_21": 45276.12,
+    "ema_55": 45554.29,
+    "ema_200": 45949.39,
+    "rsi_14": 47.14,
+    "adx_14": 19.41,
+    "atr_14": 403.73,
+    "macd_hist": 40.74
   },
   "news": [
+    {
+      "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
+      "link": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "date": "Tue, 22 Dec 2026 13:32:19 +0000"
+    },
     {
       "title": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
       "link": "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
@@ -46,11 +51,6 @@
       "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
       "link": "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
       "date": "Mon, 21 Dec 2026 17:42:56 +0000"
-    },
-    {
-      "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
-      "link": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "date": "Mon, 21 Dec 2026 13:28:07 +0000"
     }
   ]
 }
