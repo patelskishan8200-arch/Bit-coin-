@@ -1,30 +1,30 @@
 {
-  "updated_utc": "2026-12-22 19:39 UTC",
+  "updated_utc": "2026-12-22 20:30 UTC",
   "symbol": "BTCUSDT (1H)",
-  "price": 45379.68,
-  "signal": "WAIT / CHOP",
+  "price": 46444.01,
+  "signal": "WAIT - OVEREXTENDED",
   "action": "NO TRADE",
-  "reason": "ADX is 14.7 (< 20). Sideways market eats option premiums on Delta Exchange.",
+  "reason": "Latest 1H candle range ($1,233) exceeds 2x ATR ($919). Wait for a pullback to the 21 EMA.",
   "delta_contract": "Stay in Cash (Avoid Theta Decay)",
   "levels": {
-    "entry": 45379.68,
+    "entry": 46444.01,
     "stop_loss": null,
     "target_1": null,
     "target_2": null
   },
   "indicators": {
-    "ema_21": 45308.42,
-    "ema_55": 45515.63,
-    "ema_200": 45926.3,
-    "rsi_14": 50.89,
-    "adx_14": 14.66,
-    "atr_14": 386.19,
-    "macd_hist": 23.56
+    "ema_21": 45416.9,
+    "ema_55": 45550.96,
+    "ema_200": 45928.05,
+    "rsi_14": 64.81,
+    "adx_14": 16.51,
+    "atr_14": 459.32,
+    "macd_hist": 94.35
   },
   "news": [
     {
       "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
-      "link": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "link": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
       "date": "Tue, 22 Dec 2026 17:15:35 +0000"
     },
     {
