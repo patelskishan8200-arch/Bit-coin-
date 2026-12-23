@@ -1,27 +1,32 @@
 {
-  "updated_utc": "2026-12-23 20:27 UTC",
+  "updated_utc": "2026-12-23 21:27 UTC",
   "symbol": "BTCUSDT (1H)",
-  "price": 47166.52,
+  "price": 46926.07,
   "signal": "WAIT / CHOP",
   "action": "NO TRADE",
-  "reason": "ADX is 19.2 (< 20). Sideways market eats option premiums on Delta Exchange.",
+  "reason": "ADX is 18.4 (< 20). Sideways market eats option premiums on Delta Exchange.",
   "delta_contract": "Stay in Cash (Avoid Theta Decay)",
   "levels": {
-    "entry": 47166.52,
+    "entry": 46926.07,
     "stop_loss": null,
     "target_1": null,
     "target_2": null
   },
   "indicators": {
-    "ema_21": 46925.43,
-    "ema_55": 46511.49,
-    "ema_200": 46208.51,
-    "rsi_14": 56.12,
-    "adx_14": 19.17,
-    "atr_14": 442.02,
-    "macd_hist": -66.82
+    "ema_21": 46928.21,
+    "ema_55": 46527.44,
+    "ema_200": 46222.91,
+    "rsi_14": 51.42,
+    "adx_14": 18.37,
+    "atr_14": 446.77,
+    "macd_hist": -65.79
   },
   "news": [
+    {
+      "title": "Here\u2019s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "date": "Wed, 23 Dec 2026 21:19:00 +0000"
+    },
     {
       "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
       "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
@@ -46,11 +51,6 @@
       "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
       "link": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
       "date": "Tue, 22 Dec 2026 13:32:19 +0000"
-    },
-    {
-      "title": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
-      "link": "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "date": "Tue, 22 Dec 2026 12:01:57 +0000"
     }
   ]
 }
