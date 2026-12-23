@@ -1,25 +1,25 @@
 {
-  "updated_utc": "2026-12-23 14:40 UTC",
+  "updated_utc": "2026-12-23 15:36 UTC",
   "symbol": "BTCUSDT (1H)",
-  "price": 46444.26,
+  "price": 46343.15,
   "signal": "BULLISH BIAS (WAIT)",
   "action": "WATCH FOR CALL",
   "reason": "Trend is bullish, but wait for RSI (50-68) & MACD histogram alignment on pullback to 21 EMA.",
   "delta_contract": "Stay in Cash (Avoid Theta Decay)",
   "levels": {
-    "entry": 46444.26,
+    "entry": 46343.15,
     "stop_loss": null,
     "target_1": null,
     "target_2": null
   },
   "indicators": {
-    "ema_21": 46891.51,
-    "ema_55": 46402.92,
-    "ema_200": 46227.47,
-    "rsi_14": 45.43,
-    "adx_14": 27.49,
-    "atr_14": 500.37,
-    "macd_hist": -138.97
+    "ema_21": 46854.18,
+    "ema_55": 46406.0,
+    "ema_200": 46224.12,
+    "rsi_14": 44.03,
+    "adx_14": 26.03,
+    "atr_14": 521.59,
+    "macd_hist": -163.77
   },
   "news": [
     {
