@@ -1,27 +1,32 @@
 {
-  "updated_utc": "2026-12-23 17:34 UTC",
+  "updated_utc": "2026-12-23 18:33 UTC",
   "symbol": "BTCUSDT (1H)",
-  "price": 46806.2,
+  "price": 46981.33,
   "signal": "STRONG CALL",
   "action": "BUY CALL (CE)",
   "reason": "Price above 200 EMA, bullish 21/55 EMA stack, rising MACD, and healthy RSI.",
   "delta_contract": "C-BTC-47000 (ATM Daily/Weekly)",
   "levels": {
-    "entry": 46806.2,
-    "stop_loss": 46063.0,
-    "target_1": 47797.1,
-    "target_2": 48292.6
+    "entry": 46981.33,
+    "stop_loss": 46264.8,
+    "target_1": 47936.8,
+    "target_2": 48414.5
   },
   "indicators": {
-    "ema_21": 46866.51,
-    "ema_55": 46443.3,
-    "ema_200": 46228.09,
-    "rsi_14": 50.57,
-    "adx_14": 22.95,
-    "atr_14": 495.47,
-    "macd_hist": -133.06
+    "ema_21": 46888.71,
+    "ema_55": 46467.41,
+    "ema_200": 46234.45,
+    "rsi_14": 53.23,
+    "adx_14": 21.26,
+    "atr_14": 477.72,
+    "macd_hist": -106.89
   },
   "news": [
+    {
+      "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+      "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "date": "Wed, 23 Dec 2026 17:40:18 +0000"
+    },
     {
       "title": "How to survive a merry little crypto interrogation this Christmas",
       "link": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
@@ -31,11 +36,6 @@
       "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
       "link": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
       "date": "Wed, 23 Dec 2026 09:38:14 +0000"
-    },
-    {
-      "title": "Here\u2019s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "date": "Wed, 23 Dec 2026 05:57:22 +0000"
     },
     {
       "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
