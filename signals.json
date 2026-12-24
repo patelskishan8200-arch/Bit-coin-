@@ -1,27 +1,32 @@
 {
-  "updated_utc": "2026-12-24 11:35 UTC",
+  "updated_utc": "2026-12-24 12:38 UTC",
   "symbol": "BTCUSDT (1H)",
-  "price": 48333.2,
+  "price": 48485.73,
   "signal": "BULLISH BIAS (WAIT)",
   "action": "WATCH FOR CALL",
   "reason": "Trend is bullish, but wait for RSI (50-68) & MACD histogram alignment on pullback to 21 EMA.",
   "delta_contract": "Stay in Cash (Avoid Theta Decay)",
   "levels": {
-    "entry": 48333.2,
+    "entry": 48485.73,
     "stop_loss": null,
     "target_1": null,
     "target_2": null
   },
   "indicators": {
-    "ema_21": 47528.52,
-    "ema_55": 46969.16,
-    "ema_200": 46394.11,
-    "rsi_14": 72.26,
-    "adx_14": 24.5,
-    "atr_14": 369.95,
-    "macd_hist": 102.1
+    "ema_21": 47614.31,
+    "ema_55": 47022.77,
+    "ema_200": 46388.15,
+    "rsi_14": 74.16,
+    "adx_14": 26.6,
+    "atr_14": 377.04,
+    "macd_hist": 104.84
   },
   "news": [
+    {
+      "title": "Russia\u2019s largest bank Sberbank rolls out crypto trading",
+      "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "date": "Thu, 24 Dec 2026 12:24:16 +0000"
+    },
     {
       "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
       "link": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
@@ -46,11 +51,6 @@
       "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
       "link": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
       "date": "Wed, 23 Dec 2026 09:38:14 +0000"
-    },
-    {
-      "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
-      "link": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "date": "Tue, 22 Dec 2026 17:15:35 +0000"
     }
   ]
 }
