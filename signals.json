@@ -1,27 +1,32 @@
 {
-  "updated_utc": "2026-12-24 08:45 UTC",
+  "updated_utc": "2026-12-24 09:40 UTC",
   "symbol": "BTCUSDT (1H)",
-  "price": 48044.47,
-  "signal": "WAIT / CHOP",
-  "action": "NO TRADE",
-  "reason": "ADX is 19.3 (< 20). Sideways market eats option premiums on Delta Exchange.",
+  "price": 48253.48,
+  "signal": "BULLISH BIAS (WAIT)",
+  "action": "WATCH FOR CALL",
+  "reason": "Trend is bullish, but wait for RSI (50-68) & MACD histogram alignment on pullback to 21 EMA.",
   "delta_contract": "Stay in Cash (Avoid Theta Decay)",
   "levels": {
-    "entry": 48044.47,
+    "entry": 48253.48,
     "stop_loss": null,
     "target_1": null,
     "target_2": null
   },
   "indicators": {
-    "ema_21": 47278.67,
-    "ema_55": 46817.66,
-    "ema_200": 46328.93,
-    "rsi_14": 69.1,
-    "adx_14": 19.28,
-    "atr_14": 390.83,
-    "macd_hist": 73.96
+    "ema_21": 47371.01,
+    "ema_55": 46870.51,
+    "ema_200": 46358.27,
+    "rsi_14": 71.68,
+    "adx_14": 21.02,
+    "atr_14": 378.82,
+    "macd_hist": 96.72
   },
   "news": [
+    {
+      "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+      "link": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "date": "Thu, 24 Dec 2026 09:08:08 +0000"
+    },
     {
       "title": "Here\u2019s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
@@ -46,11 +51,6 @@
       "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
       "link": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
       "date": "Tue, 22 Dec 2026 17:15:35 +0000"
-    },
-    {
-      "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
-      "link": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "date": "Tue, 22 Dec 2026 13:32:19 +0000"
     }
   ]
 }
