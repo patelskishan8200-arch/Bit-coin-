@@ -1,27 +1,32 @@
 {
-  "updated_utc": "2026-12-24 12:38 UTC",
+  "updated_utc": "2026-12-24 13:47 UTC",
   "symbol": "BTCUSDT (1H)",
-  "price": 48485.73,
+  "price": 48667.91,
   "signal": "BULLISH BIAS (WAIT)",
   "action": "WATCH FOR CALL",
   "reason": "Trend is bullish, but wait for RSI (50-68) & MACD histogram alignment on pullback to 21 EMA.",
   "delta_contract": "Stay in Cash (Avoid Theta Decay)",
   "levels": {
-    "entry": 48485.73,
+    "entry": 48667.91,
     "stop_loss": null,
     "target_1": null,
     "target_2": null
   },
   "indicators": {
-    "ema_21": 47614.31,
-    "ema_55": 47022.77,
-    "ema_200": 46388.15,
-    "rsi_14": 74.16,
-    "adx_14": 26.6,
-    "atr_14": 377.04,
-    "macd_hist": 104.84
+    "ema_21": 47711.74,
+    "ema_55": 47082.2,
+    "ema_200": 46405.85,
+    "rsi_14": 76.22,
+    "adx_14": 28.64,
+    "atr_14": 372.18,
+    "macd_hist": 111.42
   },
   "news": [
+    {
+      "title": "Here\u2019s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "date": "Thu, 24 Dec 2026 13:25:01 +0000"
+    },
     {
       "title": "Russia\u2019s largest bank Sberbank rolls out crypto trading",
       "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
@@ -31,11 +36,6 @@
       "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
       "link": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
       "date": "Thu, 24 Dec 2026 09:08:08 +0000"
-    },
-    {
-      "title": "Here\u2019s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "date": "Thu, 24 Dec 2026 06:00:00 +0000"
     },
     {
       "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
