@@ -17,14 +17,14 @@
     "id": "30m-1798182000000",
     "timeframe": "30m",
     "direction": "CALL",
-    "status": "OPEN",
+    "status": "T1_HIT",
     "entry_date": "2026-12-25 07:55 UTC",
     "entry": 49476.19,
     "sl": 49021.11,
     "t1": 50082.96,
     "t2": 50386.34,
-    "exit_date": null,
-    "exit_price": null,
+    "exit_date": "2026-12-25 07:56 UTC",
+    "exit_price": 50082.96,
     "entry_candle_time": 1798182000000
   }
 ]
