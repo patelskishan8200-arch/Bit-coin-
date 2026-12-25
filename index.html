@@ -15,14 +15,21 @@
       --red: #ff4d6d;
       --amber: #f5b700;
       --blue: #38bdf8;
+      --btn-active: #2563eb;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-    body { background: var(--bg); color: var(--text); padding: 18px; max-width: 1080px; margin: 0 auto; }
-    header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; padding-bottom: 12px; border-bottom: 1px solid var(--border); }
+    body { background: var(--bg); color: var(--text); padding: 18px; max-width: 1120px; margin: 0 auto; }
+    header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; padding-bottom: 12px; border-bottom: 1px solid var(--border); }
     h1 { font-size: 1.3rem; letter-spacing: 0.3px; }
     .meta { font-size: 0.82rem; color: var(--muted); display: flex; align-items: center; gap: 8px; }
     .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green); display: inline-block; animation: pulse 2s infinite; }
     @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+
+    .tabs { display: flex; gap: 8px; margin-bottom: 16px; flex-wrap: wrap; }
+    .tab-btn { background: var(--card); color: var(--text); border: 1px solid var(--border); border-radius: 8px; padding: 8px 16px; font-size: 0.88rem; font-weight: 600; cursor: pointer; }
+    .tab-btn.active { background: var(--btn-active); border-color: var(--btn-active); color: #fff; }
+    .filter-btn { background: var(--card); color: var(--muted); border: 1px solid var(--border); border-radius: 6px; padding: 5px 12px; font-size: 0.78rem; font-weight: 600; cursor: pointer; }
+    .filter-btn.active { border-color: var(--blue); color: var(--blue); }
 
     .hero { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px; margin-bottom: 16px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; }
     .price-box .label { font-size: 0.78rem; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; }
@@ -54,12 +61,22 @@
     .tp { color: var(--green); font-weight: 600; }
 
     .section-title { font-size: 0.82rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.8px; margin: 14px 0 8px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin-bottom: 16px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-bottom: 16px; }
     .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 15px; }
     .card .label { font-size: 0.75rem; color: var(--muted); text-transform: uppercase; margin-bottom: 5px; }
-    .card .val { font-size: 1.2rem; font-weight: 600; }
+    .card .val { font-size: 1.25rem; font-weight: 700; }
 
     .reason { background: var(--card); border-left: 3px solid var(--blue); border-radius: 6px; padding: 12px 15px; margin-bottom: 16px; font-size: 0.9rem; line-height: 1.45; }
+    .table-wrap { overflow-x: auto; background: var(--card); border: 1px solid var(--border); border-radius: 10px; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.84rem; min-width: 760px; }
+    th, td { padding: 11px 12px; text-align: left; border-bottom: 1px solid var(--border); }
+    th { color: var(--muted); font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.5px; }
+    tr:last-child td { border-bottom: none; }
+    .pill { font-size: 0.72rem; font-weight: 700; padding: 3px 8px; border-radius: 999px; display: inline-block; }
+    .pill.open { background: rgba(56, 189, 248, 0.14); color: var(--blue); }
+    .pill.win { background: rgba(0, 210, 138, 0.15); color: var(--green); }
+    .pill.loss { background: rgba(255, 77, 109, 0.15); color: var(--red); }
+
     .news-list { list-style: none; }
     .news-list li { padding: 9px 0; border-bottom: 1px solid var(--border); }
     .news-list li:last-child { border-bottom: none; }
@@ -75,78 +92,132 @@
     <div class="meta"><span class="dot"></span> <span id="updated">Connecting live feed...</span></div>
   </header>
 
-  <div class="hero">
-    <div class="price-box">
-      <div class="label">BTCUSDT • Live Price (Updates every 15s)</div>
-      <div class="price" id="price">--</div>
+  <div class="tabs">
+    <button class="tab-btn active" id="tab-live" onclick="switchTab('live')">Live Signals</button>
+    <button class="tab-btn" id="tab-history" onclick="switchTab('history')">Trade History</button>
+  </div>
+
+  <!-- VIEW 1: LIVE SIGNALS -->
+  <div id="view-live">
+    <div class="hero">
+      <div class="price-box">
+        <div class="label">BTCUSDT • Live Price (Updates every 15s)</div>
+        <div class="price" id="price">--</div>
+      </div>
+      <div class="confluence-box">
+        <div id="confluence-badge" class="badge wait">LOADING...</div>
+        <div class="meta" style="justify-content:flex-end; margin-top:6px;" id="confluence-sub">Primary filter: 30m • 1H • 4H</div>
+      </div>
     </div>
-    <div class="confluence-box">
-      <div id="confluence-badge" class="badge wait">LOADING...</div>
-      <div class="meta" style="justify-content:flex-end; margin-top:6px;" id="confluence-sub">Primary filter: 30m • 1H • 4H</div>
+
+    <div class="reason" id="reason">Fetching live candlestick data from Binance Vision...</div>
+
+    <div class="section-title">Primary Trade Matrix (30m + 1H + 4H) &amp; Timing Helper (15m)</div>
+    <div class="tf-grid">
+      <div class="tf-card primary">
+        <div class="tf-head"><span class="tf-title">30m</span><span class="tf-role accent">PRIMARY EXECUTION</span></div>
+        <div class="tf-badge wait" id="sig-30m">LOADING</div>
+        <div class="tf-bt">Backtest: 51.0% T1 • 44.9% T2 (49 trades)</div>
+        <div class="tf-metrics" id="met-30m">EMA 21/55 + RSI + ADX</div>
+        <div class="tf-levels" id="lvl-30m">—</div>
+      </div>
+      <div class="tf-card primary">
+        <div class="tf-head"><span class="tf-title">1H</span><span class="tf-role accent">HIGH CONVICTION</span></div>
+        <div class="tf-badge wait" id="sig-1h">LOADING</div>
+        <div class="tf-bt">Backtest: 56.2% T1 • 46.7% T2 (16 trades)</div>
+        <div class="tf-metrics" id="met-1h">EMA 21/55/200 + MACD</div>
+        <div class="tf-levels" id="lvl-1h">—</div>
+      </div>
+      <div class="tf-card primary">
+        <div class="tf-head"><span class="tf-title">4H</span><span class="tf-role accent">MACRO TREND FILTER</span></div>
+        <div class="tf-badge wait" id="sig-4h">LOADING</div>
+        <div class="tf-bt">Backtest: 53.8% T1 • 38.5% T2 (52 trades)</div>
+        <div class="tf-metrics" id="met-4h">EMA 50/200 + ADX</div>
+        <div class="tf-levels" id="lvl-4h">—</div>
+      </div>
+      <div class="tf-card secondary">
+        <div class="tf-head"><span class="tf-title">15m</span><span class="tf-role">TIMING ONLY</span></div>
+        <div class="tf-badge wait" id="sig-15m">LOADING</div>
+        <div class="tf-bt" style="color:var(--amber)">Backtest: 47.5% T1 • Fees erode edge</div>
+        <div class="tf-metrics" id="met-15m">EMA 9/21 + VWAP + RSI</div>
+        <div class="tf-levels" id="lvl-15m">—</div>
+      </div>
+    </div>
+
+    <div class="section-title" id="exec-title">Delta Exchange Active Execution Plan (Locked to Closed Candle)</div>
+    <div class="grid">
+      <div class="card">
+        <div class="label">Recommended Contract</div>
+        <div class="val" id="contract" style="font-size:1.0rem;">--</div>
+      </div>
+      <div class="card">
+        <div class="label">Locked Entry (Prev Close)</div>
+        <div class="val entry" id="entry-val">--</div>
+      </div>
+      <div class="card">
+        <div class="label">Stop-Loss (1.5× ATR)</div>
+        <div class="val sl" id="sl">--</div>
+      </div>
+      <div class="card">
+        <div class="label">T1 (Book 50% / 2× ATR)</div>
+        <div class="val tp" id="t1">--</div>
+      </div>
+      <div class="card">
+        <div class="label">T2 (Exit / 3× ATR)</div>
+        <div class="val tp" id="t2">--</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="label" style="margin-bottom:8px;">Latest Bitcoin News (from hourly signals.json)</div>
+      <ul class="news-list" id="news"><li class="meta">Loading news...</li></ul>
     </div>
   </div>
 
-  <div class="reason" id="reason">Fetching live candlestick data from Binance Vision...</div>
+  <!-- VIEW 2: TRADE HISTORY -->
+  <div id="view-history" style="display:none;">
+    <div class="grid">
+      <div class="card"><div class="label">Total Signals</div><div class="val" id="h-total">0</div></div>
+      <div class="card"><div class="label">Open Trades</div><div class="val" style="color:var(--blue)" id="h-open">0</div></div>
+      <div class="card"><div class="label">T1 / T2 Hits</div><div class="val tp" id="h-wins">0</div></div>
+      <div class="card"><div class="label">SL Hits</div><div class="val sl" id="h-losses">0</div></div>
+      <div class="card"><div class="label">Overall Win Rate</div><div class="val" id="h-wr">0%</div></div>
+    </div>
 
-  <div class="section-title">Primary Trade Matrix (30m + 1H + 4H) &amp; Timing Helper (15m)</div>
-  <div class="tf-grid">
-    <div class="tf-card primary">
-      <div class="tf-head"><span class="tf-title">30m</span><span class="tf-role accent">PRIMARY EXECUTION</span></div>
-      <div class="tf-badge wait" id="sig-30m">LOADING</div>
-      <div class="tf-bt">Backtest: 51.0% T1 • 44.9% T2 (49 trades)</div>
-      <div class="tf-metrics" id="met-30m">EMA 21/55 + RSI + ADX</div>
-      <div class="tf-levels" id="lvl-30m">—</div>
-    </div>
-    <div class="tf-card primary">
-      <div class="tf-head"><span class="tf-title">1H</span><span class="tf-role accent">HIGH CONVICTION</span></div>
-      <div class="tf-badge wait" id="sig-1h">LOADING</div>
-      <div class="tf-bt">Backtest: 56.2% T1 • 46.7% T2 (16 trades)</div>
-      <div class="tf-metrics" id="met-1h">EMA 21/55/200 + MACD</div>
-      <div class="tf-levels" id="lvl-1h">—</div>
-    </div>
-    <div class="tf-card primary">
-      <div class="tf-head"><span class="tf-title">4H</span><span class="tf-role accent">MACRO TREND FILTER</span></div>
-      <div class="tf-badge wait" id="sig-4h">LOADING</div>
-      <div class="tf-bt">Backtest: 53.8% T1 • 38.5% T2 (52 trades)</div>
-      <div class="tf-metrics" id="met-4h">EMA 50/200 + ADX</div>
-      <div class="tf-levels" id="lvl-4h">—</div>
-    </div>
-    <div class="tf-card secondary">
-      <div class="tf-head"><span class="tf-title">15m</span><span class="tf-role">TIMING ONLY</span></div>
-      <div class="tf-badge wait" id="sig-15m">LOADING</div>
-      <div class="tf-bt" style="color:var(--amber)">Backtest: 47.5% T1 • Fees erode edge</div>
-      <div class="tf-metrics" id="met-15m">EMA 9/21 + VWAP + RSI</div>
-      <div class="tf-levels" id="lvl-15m">—</div>
-    </div>
-  </div>
+    <div class="section-title">Performance Breakdown by Timeframe</div>
+    <div class="tf-grid" id="tf-stats-grid"></div>
 
-  <div class="section-title" id="exec-title">Delta Exchange Active Execution Plan (Locked to Closed Candle)</div>
-  <div class="grid">
-    <div class="card">
-      <div class="label">Recommended Contract</div>
-      <div class="val" id="contract" style="font-size:1.0rem;">--</div>
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin:14px 0 8px;">
+      <div class="section-title" style="margin:0;">Signal Log (Auto-tracked via history.json)</div>
+      <div style="display:flex; gap:6px; flex-wrap:wrap;">
+        <button class="filter-btn active" onclick="setFilter('ALL', this)">All</button>
+        <button class="filter-btn" onclick="setFilter('15m', this)">15m</button>
+        <button class="filter-btn" onclick="setFilter('30m', this)">30m</button>
+        <button class="filter-btn" onclick="setFilter('1h', this)">1H</button>
+        <button class="filter-btn" onclick="setFilter('4h', this)">4H</button>
+      </div>
     </div>
-    <div class="card">
-      <div class="label">Locked Entry (Prev Close)</div>
-      <div class="val entry" id="entry-val">--</div>
-    </div>
-    <div class="card">
-      <div class="label">Stop-Loss (1.5× ATR)</div>
-      <div class="val sl" id="sl">--</div>
-    </div>
-    <div class="card">
-      <div class="label">T1 (Book 50% / 2× ATR)</div>
-      <div class="val tp" id="t1">--</div>
-    </div>
-    <div class="card">
-      <div class="label">T2 (Exit / 3× ATR)</div>
-      <div class="val tp" id="t2">--</div>
-    </div>
-  </div>
 
-  <div class="card">
-    <div class="label" style="margin-bottom:8px;">Latest Bitcoin News (from hourly signals.json)</div>
-    <ul class="news-list" id="news"><li class="meta">Loading news...</li></ul>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Timeframe</th>
+            <th>Direction</th>
+            <th>Status</th>
+            <th>Entry Date</th>
+            <th>Entry</th>
+            <th>SL</th>
+            <th>Targets (T1 / T2)</th>
+            <th>Exit Date</th>
+            <th>Exit</th>
+          </tr>
+        </thead>
+        <tbody id="history-body">
+          <tr><td colspan="9" style="color:var(--muted);">Loading trade history...</td></tr>
+        </tbody>
+      </table>
+    </div>
   </div>
 
   <footer>
@@ -154,9 +225,101 @@
   </footer>
 
   <script>
+    let allHistory = [];
+    let currentFilter = "ALL";
+
     const fmt = (n) => (n !== null && n !== undefined && !isNaN(n))
       ? `$${Number(n).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`
       : "—";
+
+    function switchTab(tab) {
+      const isLive = tab === "live";
+      document.getElementById("view-live").style.display = isLive ? "block" : "none";
+      document.getElementById("view-history").style.display = isLive ? "none" : "block";
+      document.getElementById("tab-live").classList.toggle("active", isLive);
+      document.getElementById("tab-history").classList.toggle("active", !isLive);
+      if (!isLive) loadHistory();
+    }
+
+    function setFilter(tf, btn) {
+      currentFilter = tf;
+      document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      renderHistory();
+    }
+
+    async function loadHistory() {
+      try {
+        const res = await fetch(`history.json?t=${Date.now()}`);
+        const data = await res.json();
+        allHistory = Array.isArray(data) ? data : [];
+      } catch {
+        allHistory = [];
+      }
+      renderHistory();
+    }
+
+    function renderHistory() {
+      const total = allHistory.length;
+      const open = allHistory.filter(t => t.status === "OPEN").length;
+      const wins = allHistory.filter(t => t.status === "T1_HIT" || t.status === "T2_HIT").length;
+      const losses = allHistory.filter(t => t.status === "SL_HIT").length;
+      const closed = wins + losses;
+      const wr = closed ? ((wins / closed) * 100).toFixed(1) + "%" : "—";
+
+      document.getElementById("h-total").textContent = total;
+      document.getElementById("h-open").textContent = open;
+      document.getElementById("h-wins").textContent = wins;
+      document.getElementById("h-losses").textContent = losses;
+      document.getElementById("h-wr").textContent = wr;
+
+      // 4 Timeframe breakdown cards
+      const tfs = ["15m", "30m", "1h", "4h"];
+      document.getElementById("tf-stats-grid").innerHTML = tfs.map(tf => {
+        const rows = allHistory.filter(t => t.timeframe === tf);
+        const w = rows.filter(t => t.status === "T1_HIT" || t.status === "T2_HIT").length;
+        const l = rows.filter(t => t.status === "SL_HIT").length;
+        const o = rows.filter(t => t.status === "OPEN").length;
+        const rate = (w + l) ? ((w / (w + l)) * 100).toFixed(1) + "%" : "—";
+        return `
+          <div class="tf-card">
+            <div class="tf-head"><span class="tf-title">${tf.toUpperCase()}</span><span class="tf-role accent">WIN RATE: ${rate}</span></div>
+            <div class="tf-metrics">
+              Signals: <b>${rows.length}</b> • Open: <b>${o}</b><br>
+              T1/T2 Hits: <b class="tp">${w}</b> • SL Hits: <b class="sl">${l}</b>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      const filtered = currentFilter === "ALL"
+        ? allHistory
+        : allHistory.filter(t => t.timeframe === currentFilter);
+
+      const tbody = document.getElementById("history-body");
+      if (!filtered.length) {
+        tbody.innerHTML = `<tr><td colspan="9" style="color:var(--muted);">No logged trades yet for ${currentFilter.toUpperCase()}. Trades log automatically every hour via GitHub Actions.</td></tr>`;
+        return;
+      }
+
+      tbody.innerHTML = filtered.map(t => {
+        const pillCls = t.status === "OPEN" ? "open" : (t.status === "SL_HIT" ? "loss" : "win");
+        const dirCls = t.direction === "CALL" ? "tp" : "sl";
+        return `
+          <tr>
+            <td><b>${t.timeframe.toUpperCase()}</b></td>
+            <td class="${dirCls}">${t.direction}</td>
+            <td><span class="pill ${pillCls}">${t.status}</span></td>
+            <td>${t.entry_date || "—"}</td>
+            <td>${fmt(t.entry)}</td>
+            <td class="sl">${fmt(t.sl)}</td>
+            <td class="tp">${fmt(t.t1)} / ${fmt(t.t2)}</td>
+            <td>${t.exit_date || "—"}</td>
+            <td>${t.exit_price ? fmt(t.exit_price) : "—"}</td>
+          </tr>
+        `;
+      }).join("");
+    }
 
     async function fetchKlines(interval, limit = 220) {
       const url = `https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=${interval}&limit=${limit}`;
@@ -280,7 +443,6 @@
         document.getElementById("price").textContent = fmt(livePrice);
         document.getElementById("updated").textContent = `Live • ${new Date().toLocaleTimeString()}`;
 
-        // Use ONLY closed candles (exclude last live ticking candle) to keep Entry/SL/TP locked
         const closed15 = c15.slice(0, -1);
         const closed30 = c30.slice(0, -1);
         const closed1h = c1h.slice(0, -1);
@@ -288,9 +450,8 @@
 
         let bullCount = 0, bearCount = 0;
 
-        // --- 30m Primary Execution ---
-        const cl30 = closed30.map(c => c.close);
-        const e30 = cl30.at(-1);
+        // 30m
+        const cl30 = closed30.map(c => c.close), e30 = cl30.at(-1);
         const e21_30 = ema(cl30, 21).at(-1), e55_30 = ema(cl30, 55).at(-1);
         const r30 = rsi(cl30), { atr: atr30, adx: adx30 } = atrAdx(closed30);
         let dir30 = null;
@@ -305,9 +466,8 @@
         document.getElementById("met-30m").innerHTML = `EMA21/55: <b>${Math.round(e21_30)}/${Math.round(e55_30)}</b><br>RSI: <b>${r30.toFixed(1)}</b> • ADX: <b>${adx30.toFixed(1)}</b>`;
         renderLevels("lvl-30m", lvl30);
 
-        // --- 1H High Conviction ---
-        const cl1h = closed1h.map(c => c.close);
-        const e1h = cl1h.at(-1);
+        // 1H
+        const cl1h = closed1h.map(c => c.close), e1h = cl1h.at(-1);
         const e21_1 = ema(cl1h, 21).at(-1), e55_1 = ema(cl1h, 55).at(-1), e200_1 = ema(cl1h, 200).at(-1);
         const r1h = rsi(cl1h), mh1 = macdHist(cl1h), { atr: atr1h, adx: adx1h } = atrAdx(closed1h);
         const last1h = closed1h.at(-1), range1h = last1h.high - last1h.low;
@@ -332,9 +492,8 @@
         document.getElementById("met-1h").innerHTML = `200EMA: <b>${Math.round(e200_1)}</b> • ADX: <b>${adx1h.toFixed(1)}</b><br>RSI: <b>${r1h.toFixed(1)}</b> • ATR: <b>$${Math.round(atr1h)}</b>`;
         renderLevels("lvl-1h", lvl1h);
 
-        // --- 4H Macro Trend Filter ---
-        const cl4h = closed4h.map(c => c.close);
-        const e4h = cl4h.at(-1);
+        // 4H
+        const cl4h = closed4h.map(c => c.close), e4h = cl4h.at(-1);
         const e50_4 = ema(cl4h, 50).at(-1), e200_4 = ema(cl4h, 200).at(-1);
         const { atr: atr4h, adx: adx4h } = atrAdx(closed4h);
         let dir4h = null;
@@ -349,9 +508,8 @@
         document.getElementById("met-4h").innerHTML = `EMA50/200: <b>${Math.round(e50_4)}/${Math.round(e200_4)}</b><br>ADX: <b>${adx4h.toFixed(1)}</b>`;
         renderLevels("lvl-4h", lvl4h);
 
-        // --- 15m Timing Only (Excluded from Confluence Score) ---
-        const cl15 = closed15.map(c => c.close);
-        const e15 = cl15.at(-1);
+        // 15m Timing Only
+        const cl15 = closed15.map(c => c.close), e15 = cl15.at(-1);
         const e9_15 = ema(cl15, 9).at(-1), e21_15 = ema(cl15, 21).at(-1);
         const r15 = rsi(cl15), vw15 = vwapRecent(closed15, 24), { atr: atr15 } = atrAdx(closed15);
         let dir15 = null;
@@ -366,7 +524,6 @@
         document.getElementById("met-15m").innerHTML = `EMA9/21: <b>${Math.round(e9_15)}/${Math.round(e21_15)}</b><br>VWAP: <b>${fmt(vw15)}</b> • RSI: <b>${r15.toFixed(1)}</b>`;
         renderLevels("lvl-15m", lvl15);
 
-        // --- Bottom Execution Plan: Strictly 1H -> 30m (only if aligned with 4H or strong) ---
         let activeTF = null, activeDir = null, activeLvl = null;
         if (dir1h && (!dir4h || dir1h === dir4h)) {
           activeTF = "1H HIGH-CONVICTION"; activeDir = dir1h; activeLvl = lvl1h;
@@ -394,7 +551,6 @@
           document.getElementById("t2").textContent = "—";
         }
 
-        // --- Confluence Score Badge (STRICTLY 30m + 1H + 4H) ---
         const cBadge = document.getElementById("confluence-badge");
         const cSub = document.getElementById("confluence-sub");
         if (bullCount === 3) {
@@ -445,6 +601,7 @@
 
     updateLive();
     loadNews();
+    loadHistory();
     setInterval(updateLive, 15000);
   </script>
 </body>
