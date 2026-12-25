@@ -1,25 +1,25 @@
 {
-  "updated_utc": "2026-12-25 00:32 UTC",
+  "updated_utc": "2026-12-25 01:50 UTC",
   "symbol": "BTCUSDT (1H)",
-  "price": 49185.07,
+  "price": 49542.1,
   "signal": "STRONG CALL",
   "action": "BUY CALL (CE)",
   "reason": "Price above 200 EMA, bullish 21/55 EMA stack, rising MACD, and healthy RSI.",
-  "delta_contract": "C-BTC-49000 (ATM Daily/Weekly)",
+  "delta_contract": "C-BTC-49500 (ATM Daily/Weekly)",
   "levels": {
-    "entry": 49185.07,
-    "stop_loss": 48460.4,
-    "target_1": 50151.3,
-    "target_2": 50634.5
+    "entry": 49542.1,
+    "stop_loss": 48826.3,
+    "target_1": 50496.5,
+    "target_2": 50973.6
   },
   "indicators": {
-    "ema_21": 48557.67,
-    "ema_55": 47723.62,
-    "ema_200": 46657.35,
-    "rsi_14": 63.41,
-    "adx_14": 33.67,
-    "atr_14": 483.13,
-    "macd_hist": -19.62
+    "ema_21": 48660.13,
+    "ema_55": 47793.95,
+    "ema_200": 46675.09,
+    "rsi_14": 67.43,
+    "adx_14": 34.09,
+    "atr_14": 477.18,
+    "macd_hist": 8.0
   },
   "news": [
     {
