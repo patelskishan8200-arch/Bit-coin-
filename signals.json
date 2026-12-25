@@ -1,27 +1,32 @@
 {
-  "updated_utc": "2026-12-25 05:42 UTC",
+  "updated_utc": "2026-12-25 06:47 UTC",
   "symbol": "BTCUSDT (1H)",
-  "price": 49718.16,
+  "price": 49717.42,
   "signal": "STRONG CALL",
   "action": "BUY CALL (CE)",
   "reason": "Price above 200 EMA, bullish 21/55 EMA stack, rising MACD, and healthy RSI.",
   "delta_contract": "C-BTC-49500 (ATM Daily/Weekly)",
   "levels": {
-    "entry": 49718.16,
-    "stop_loss": 49054.5,
-    "target_1": 50603.0,
-    "target_2": 51045.4
+    "entry": 49717.42,
+    "stop_loss": 49085.4,
+    "target_1": 50560.1,
+    "target_2": 50981.4
   },
   "indicators": {
-    "ema_21": 48916.39,
-    "ema_55": 48019.62,
-    "ema_200": 46757.7,
-    "rsi_14": 67.79,
-    "adx_14": 34.98,
-    "atr_14": 442.41,
-    "macd_hist": -0.15
+    "ema_21": 48987.49,
+    "ema_55": 48079.53,
+    "ema_200": 46776.7,
+    "rsi_14": 67.8,
+    "adx_14": 35.57,
+    "atr_14": 421.34,
+    "macd_hist": 3.29
   },
   "news": [
+    {
+      "title": "Here\u2019s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "date": "Fri, 25 Dec 2026 06:00:00 +0000"
+    },
     {
       "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
       "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
@@ -46,11 +51,6 @@
       "title": "How to survive a merry little crypto interrogation this Christmas",
       "link": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
       "date": "Wed, 23 Dec 2026 11:00:00 +0000"
-    },
-    {
-      "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
-      "link": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "date": "Wed, 23 Dec 2026 09:38:14 +0000"
     }
   ]
 }
