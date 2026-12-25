@@ -1,36 +1,31 @@
 {
-  "updated_utc": "2026-12-25 03:39 UTC",
+  "updated_utc": "2026-12-25 04:43 UTC",
   "symbol": "BTCUSDT (1H)",
-  "price": 49323.38,
+  "price": 49342.99,
   "signal": "BULLISH BIAS (WAIT)",
   "action": "WATCH FOR CALL",
   "reason": "Trend is bullish, but wait for RSI (50-68) & MACD histogram alignment on pullback to 21 EMA.",
   "delta_contract": "Stay in Cash (Avoid Theta Decay)",
   "levels": {
-    "entry": 49323.38,
+    "entry": 49342.99,
     "stop_loss": null,
     "target_1": null,
     "target_2": null
   },
   "indicators": {
-    "ema_21": 48780.2,
-    "ema_55": 47903.32,
-    "ema_200": 46718.5,
-    "rsi_14": 62.78,
-    "adx_14": 34.44,
-    "atr_14": 447.48,
-    "macd_hist": -6.69
+    "ema_21": 48835.45,
+    "ema_55": 47956.45,
+    "ema_200": 46751.64,
+    "rsi_14": 63.13,
+    "adx_14": 34.34,
+    "atr_14": 432.18,
+    "macd_hist": -14.21
   },
   "news": [
     {
       "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
       "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
       "date": "Thu, 24 Dec 2026 16:26:00 +0000"
-    },
-    {
-      "title": "Here\u2019s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "date": "Thu, 24 Dec 2026 13:25:01 +0000"
     },
     {
       "title": "Russia\u2019s largest bank Sberbank rolls out crypto trading",
@@ -51,6 +46,11 @@
       "title": "How to survive a merry little crypto interrogation this Christmas",
       "link": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
       "date": "Wed, 23 Dec 2026 11:00:00 +0000"
+    },
+    {
+      "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
+      "link": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "date": "Wed, 23 Dec 2026 09:38:14 +0000"
     }
   ]
 }
