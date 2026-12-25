@@ -1,1 +1,30 @@
-[]
+[
+  {
+    "id": "4h-1798156800000",
+    "timeframe": "4h",
+    "direction": "PUT",
+    "status": "OPEN",
+    "entry_date": "2026-12-25 07:55 UTC",
+    "entry": 49372.75,
+    "sl": 50901.04,
+    "t1": 47335.03,
+    "t2": 46316.17,
+    "exit_date": null,
+    "exit_price": null,
+    "entry_candle_time": 1798156800000
+  },
+  {
+    "id": "30m-1798182000000",
+    "timeframe": "30m",
+    "direction": "CALL",
+    "status": "OPEN",
+    "entry_date": "2026-12-25 07:55 UTC",
+    "entry": 49476.19,
+    "sl": 49021.11,
+    "t1": 50082.96,
+    "t2": 50386.34,
+    "exit_date": null,
+    "exit_price": null,
+    "entry_candle_time": 1798182000000
+  }
+]
