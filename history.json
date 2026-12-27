@@ -1,16 +1,30 @@
 [
   {
-    "id": "30m-1798378200000",
+    "id": "30m-1798381800000",
     "timeframe": "30m",
     "direction": "CALL",
     "status": "OPEN",
+    "entry_date": "2026-12-27 15:22 UTC",
+    "entry": 49845.65,
+    "sl": 49458.87,
+    "t1": 50361.36,
+    "t2": 50619.22,
+    "exit_date": null,
+    "exit_price": null,
+    "entry_candle_time": 1798381800000
+  },
+  {
+    "id": "30m-1798378200000",
+    "timeframe": "30m",
+    "direction": "CALL",
+    "status": "T1_HIT",
     "entry_date": "2026-12-27 14:24 UTC",
     "entry": 49596.53,
     "sl": 49238.8,
     "t1": 50073.51,
     "t2": 50311.99,
-    "exit_date": null,
-    "exit_price": null,
+    "exit_date": "2026-12-27 15:22 UTC",
+    "exit_price": 50073.51,
     "entry_candle_time": 1798378200000
   },
   {
