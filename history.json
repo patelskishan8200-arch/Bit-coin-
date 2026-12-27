@@ -3,14 +3,14 @@
     "id": "15m-1798326000000",
     "timeframe": "15m",
     "direction": "PUT",
-    "status": "OPEN",
+    "status": "SL_HIT",
     "entry_date": "2026-12-26 23:19 UTC",
     "entry": 49242.01,
     "sl": 49447.05,
     "t1": 48968.62,
     "t2": 48831.93,
-    "exit_date": null,
-    "exit_price": null,
+    "exit_date": "2026-12-27 00:28 UTC",
+    "exit_price": 49447.05,
     "entry_candle_time": 1798326000000
   },
   {
