@@ -17,14 +17,14 @@
     "id": "30m-1798473600000",
     "timeframe": "30m",
     "direction": "PUT",
-    "status": "OPEN",
+    "status": "SL_HIT",
     "entry_date": "2026-12-28 16:39 UTC",
     "entry": 48299.57,
     "sl": 48763.28,
     "t1": 47681.29,
     "t2": 47372.15,
-    "exit_date": null,
-    "exit_price": null,
+    "exit_date": "2026-12-28 20:28 UTC",
+    "exit_price": 48763.28,
     "entry_candle_time": 1798473600000
   },
   {
