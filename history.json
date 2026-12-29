@@ -1,5 +1,19 @@
 [
   {
+    "id": "1h-1798542000000",
+    "timeframe": "1h",
+    "direction": "PUT",
+    "status": "OPEN",
+    "entry_date": "2026-12-29 12:40 UTC",
+    "entry": 48287.06,
+    "sl": 48821.83,
+    "t1": 47574.03,
+    "t2": 47217.51,
+    "exit_date": null,
+    "exit_price": null,
+    "entry_candle_time": 1798542000000
+  },
+  {
     "id": "15m-1798542900000",
     "timeframe": "15m",
     "direction": "PUT",
