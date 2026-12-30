@@ -1,5 +1,19 @@
 [
   {
+    "id": "30m-1798624800000",
+    "timeframe": "30m",
+    "direction": "CALL",
+    "status": "OPEN",
+    "entry_date": "2026-12-30 10:37 UTC",
+    "entry": 48655.63,
+    "sl": 48281.75,
+    "t1": 49154.13,
+    "t2": 49403.38,
+    "exit_date": null,
+    "exit_price": null,
+    "entry_candle_time": 1798624800000
+  },
+  {
     "id": "15m-1798607700000",
     "timeframe": "15m",
     "direction": "CALL",
