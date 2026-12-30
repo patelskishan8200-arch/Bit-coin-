@@ -1,16 +1,30 @@
 [
   {
+    "id": "15m-1798607700000",
+    "timeframe": "15m",
+    "direction": "CALL",
+    "status": "OPEN",
+    "entry_date": "2026-12-30 05:42 UTC",
+    "entry": 48712.56,
+    "sl": 48384.13,
+    "t1": 49150.47,
+    "t2": 49369.42,
+    "exit_date": null,
+    "exit_price": null,
+    "entry_candle_time": 1798607700000
+  },
+  {
     "id": "15m-1798604100000",
     "timeframe": "15m",
     "direction": "PUT",
-    "status": "OPEN",
+    "status": "SL_HIT",
     "entry_date": "2026-12-30 04:44 UTC",
     "entry": 47999.85,
     "sl": 48291.92,
     "t1": 47610.43,
     "t2": 47415.72,
-    "exit_date": null,
-    "exit_price": null,
+    "exit_date": "2026-12-30 05:42 UTC",
+    "exit_price": 48291.92,
     "entry_candle_time": 1798604100000
   },
   {
